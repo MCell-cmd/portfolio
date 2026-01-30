@@ -30,3 +30,6 @@ Visita el portfolio en: [https://devmaikelrm.github.io/portfolio/](https://devma
 ---
 
 *"Automatizo ideas para convertirlas en proyectos reales."* ⚙️🤖
+
+---
+**© 2026 devmaikelrm**. All rights reserved.
